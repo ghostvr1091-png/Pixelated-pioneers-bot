@@ -1,0 +1,8 @@
+bot.py
+	◦	stream_monitor.py
+	◦	requirements.txt
+	◦	config.example.json
+	◦	Procfile
+	◦	.env.example
+	◦	README.md
+	◦	QUICK_START.md
